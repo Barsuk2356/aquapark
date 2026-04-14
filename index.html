@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Аквапарк Волна - море эмоций в Москве. 10 горок, тёплые бассейны, семейный отдых.">
+    <title>Аквапарк «Волна» | Москва | Билеты и цены</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --turquoise: #00E5FF;
+            --deep-blue: #0A2F6C;
+            --accent-orange: #FFB703;
+            --glass: rgba(255, 255, 255, 0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html { 
+            scroll-behavior: smooth; 
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            background: url('https://e.radikal.host/2026/04/14/55d4c8d57fc0a919d85fd96c51a76fcb.jpg') no-repeat center center fixed;
+            background-size: cover;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 47, 108, 0.65);
+            z-index: -1;
+        }
+
+        /* Анимация появления */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Header */
+        .header {
+            background: rgba(10, 47, 108, 0.95);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(0, 229, 255, 0.15);
+            transition: all 0.3s;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--turquoise);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-shadow: 0 2px 8px rgba(0,229,255,0.25);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--turquoise);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: var(--turquoise);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .btn-ticket {
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            border: none;
+            padding: 12px 26px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(255,183,3,0.25);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-ticket:hover {
+            background: #ffcc00;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255,183,3,0.35);
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero-content {
+            max-width: 780px;
+            animation: fadeUp 1s ease-out;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 3.6rem;
+            margin-bottom: 18px;
+            font-weight: 800;
+            line-height: 1.15;
+            text-shadow: 0 4px 16px rgba(0,0,0,0.4);
+        }
+
+        .hero h1 span {
+            color: var(--turquoise);
+            display: inline-block;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            margin-bottom: 32px;
+            opacity: 0.92;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+            font-weight: 400;
+        }
+
+        .btn-large {
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            padding: 16px 40px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            border: none;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 8px 24px rgba(255,183,3,0.35);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-large:hover {
+            background: #ffcc00;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(255,183,3,0.45);
+        }
+
+        /* Advantages */
+        .advantages {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .advantage-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            padding: 32px 24px;
+            border-radius: 24px;
+            text-align: center;
+            border: 1px solid rgba(0,229,255,0.15);
+            transition: all 0.4s;
+        }
+
+        .advantage-card:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+            border-color: rgba(0,229,255,0.3);
+        }
+
+        .advantage-icon {
+            font-size: 2.8rem;
+            margin-bottom: 16px;
+            color: var(--turquoise);
+            transition: transform 0.3s;
+        }
+
+        .advantage-card:hover .advantage-icon {
+            transform: scale(1.1);
+        }
+
+        .advantage-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--turquoise);
+            font-weight: 700;
+        }
+
+        .advantage-card p {
+            font-size: 0.92rem;
+            opacity: 0.88;
+            line-height: 1.5;
+        }
+
+        /* Slides */
+        .slides-section {
+            background: rgba(0, 26, 61, 0.82);
+            backdrop-filter: blur(4px);
+            padding: 80px 24px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 48px;
+            font-weight: 800;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--turquoise);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+
+        .section-title span {
+            color: var(--turquoise);
+        }
+
+        .slides-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .slide-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(0,229,255,0.15);
+            transition: all 0.4s;
+        }
+
+        .slide-card:hover {
+            transform: translateY(-10px) scale(1.01);
+            box-shadow: 0 20px 48px rgba(0,0,0,0.25);
+            border-color: rgba(0,229,255,0.3);
+        }
+
+        .slide-img-container {
+            position: relative;
+            overflow: hidden;
+            height: 220px;
+        }
+
+        .slide-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .slide-card:hover .slide-img {
+            transform: scale(1.08);
+        }
+
+        .slide-tag {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .slide-info {
+            padding: 24px;
+        }
+
+        .slide-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .slide-info h3 i {
+            color: var(--turquoise);
+        }
+
+        .slide-info p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .slide-price {
+            font-size: 1.3rem;
+            color: var(--accent-orange);
+            font-weight: 700;
+        }
+
+        /* Gallery */
+        .gallery-section {
+            padding: 80px 24px;
+            background: rgba(0,0,0,0.15);
+        }
+
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 240px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(0,229,255,0.2);
+            position: relative;
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--turquoise);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1);
+        }
+
+        /* Prices */
+        .prices {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .price-card {
+            background: rgba(255,255,255,0.06);
+            backdrop-filter: blur(10px);
+            padding: 36px 28px;
+            border-radius: 24px;
+            text-align: center;
+            border: 1px solid rgba(0,229,255,0.15);
+            transition: all 0.4s;
+            position: relative;
+        }
+
+        .price-card:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+        }
+
+        .price-card.featured {
+            border-color: var(--accent-orange);
+            transform: scale(1.03);
+            box-shadow: 0 16px 40px rgba(255,183,3,0.15);
+        }
+
+        .price-card.featured:hover {
+            transform: scale(1.03) translateY(-8px);
+        }
+
+        .badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 800;
+        }
+
+        .price-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            color: var(--turquoise);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .price-amount {
+            font-size: 2.8rem;
+            color: var(--accent-orange);
+            font-weight: 800;
+            margin: 20px 0;
+        }
+
+        .price-list {
+            list-style: none;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .price-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .price-list i {
+            margin-right: 12px;
+            color: var(--turquoise);
+            width: 20px;
+        }
+
+        .price-card .btn {
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            padding: 14px 24px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s;
+            margin-top: 8px;
+        }
+
+        .price-card .btn:hover {
+            background: #ffcc00;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255,183,3,0.35);
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: var(--deep-blue);
+            border: 1px solid var(--turquoise);
+            border-radius: 24px;
+            padding: 36px;
+            max-width: 380px;
+            width: 90%;
+            text-align: center;
+            transform: scale(0.9);
+            transition: transform 0.3s;
+        }
+
+        .modal.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-content h3 {
+            font-size: 1.7rem;
+            margin-bottom: 18px;
+            color: var(--turquoise);
+        }
+
+        .modal-content p {
+            font-size: 1rem;
+            margin-bottom: 6px;
+            opacity: 0.9;
+        }
+
+        .modal-phone {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-orange);
+            margin: 24px 0;
+            padding: 14px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50px;
+        }
+
+        .btn-call {
+            background: var(--accent-orange);
+            color: var(--deep-blue);
+            border: none;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .btn-call:hover {
+            background: #ffcc00;
+        }
+
+        .btn-close {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.25);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .btn-close:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: var(--turquoise);
+        }
+
+        /* Reviews */
+        .reviews-section {
+            background: rgba(0, 26, 61, 0.78);
+            padding: 80px 24px;
+        }
+
+        .reviews-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .review-card {
+            background: rgba(255,255,255,0.05);
+            padding: 28px;
+            border-radius: 20px;
+            border: 1px solid rgba(0,229,255,0.12);
+            transition: all 0.3s;
+        }
+
+        .review-card:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-4px);
+        }
+
+        .stars {
+            color: var(--accent-orange);
+            margin-bottom: 14px;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+        }
+
+        .review-text {
+            font-size: 0.97rem;
+            line-height: 1.6;
+            margin-bottom: 18px;
+            font-style: italic;
+            opacity: 0.92;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .review-author i {
+            font-size: 2rem;
+            color: var(--turquoise);
+            opacity: 0.8;
+        }
+
+        .review-author div h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+            color: var(--turquoise);
+        }
+
+        .review-author div p {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        /* Contacts */
+        .contacts {
+            background: rgba(0, 26, 61, 0.9);
+            padding: 60px 24px;
+        }
+
+        .contacts-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            text-align: center;
+        }
+
+        .contact-item {
+            padding: 20px;
+            border-radius: 16px;
+            transition: all 0.3s;
+        }
+
+        .contact-item:hover {
+            background: rgba(255,255,255,0.04);
+            transform: translateY(-4px);
+        }
+
+        .contact-icon {
+            font-size: 2.2rem;
+            margin-bottom: 14px;
+            color: var(--turquoise);
+            transition: transform 0.3s;
+        }
+
+        .contact-item:hover .contact-icon {
+            transform: scale(1.1);
+        }
+
+        .contact-item h4 {
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+            color: var(--turquoise);
+            font-weight: 600;
+        }
+
+        .contact-item p {
+            font-size: 0.92rem;
+            opacity: 0.88;
+        }
+
+        /* Footer */
+        .footer {
+            background: #020c1a;
+            text-align: center;
+            padding: 28px;
+            font-size: 0.88rem;
+            opacity: 0.75;
+        }
+
+        /* Burger */
+        .burger {
+            display: none;
+            font-size: 1.7rem;
+            cursor: pointer;
+            color: var(--turquoise);
+            transition: transform 0.3s;
+        }
+
+        .burger:hover {
+            transform: scale(1.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .advantages, .slides-grid, .prices, .gallery-grid, .reviews-grid, .contacts-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(10, 47, 108, 0.98);
+                flex-direction: column;
+                padding: 20px;
+                gap: 16px;
+                border-bottom: 1px solid var(--turquoise);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .burger {
+                display: block;
+            }
+
+            .advantages, .slides-grid, .prices, .gallery-grid, .reviews-grid, .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .price-card.featured {
+                transform: scale(1);
+            }
+
+            .price-card.featured:hover {
+                transform: translateY(-8px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-item {
+                height: 200px;
+            }
+            
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-water"></i> Аквапарк «Волна»</div>
+        <div class="burger" onclick="toggleMenu()">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero">Главная</a></li>
+            <li><a href="#slides">Горки</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#prices">Билеты</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <button class="btn-ticket" onclick="document.getElementById('prices').scrollIntoView({behavior: 'smooth'})">
+            <i class="fas fa-ticket"></i> Билеты
+        </button>
+    </div>
+</header>
+
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <h1>Аквапарк <span>«Волна»</span><br>Море эмоций</h1>
+        <p>10 горок • Тёплые бассейны 28–30°C • Семейный отдых • Кафе</p>
+        <button class="btn-large" onclick="document.getElementById('prices').scrollIntoView({behavior: 'smooth'})">
+            <i class="fas fa-check"></i> Выбрать билет
+        </button>
+    </div>
+</section>
+
+<div class="advantages">
+    <div class="advantage-card reveal"><div class="advantage-icon"><i class="fas fa-water-ladder"></i></div><h3>10 горок</h3><p>От экстремальных до семейных</p></div>
+    <div class="advantage-card reveal"><div class="advantage-icon"><i class="fas fa-temperature-high"></i></div><h3>Тёплая вода</h3><p>28–30°C круглый год</p></div>
+    <div class="advantage-card reveal"><div class="advantage-icon"><i class="fas fa-users"></i></div><h3>Семейные тарифы</h3><p>Скидки для семей</p></div>
+    <div class="advantage-card reveal"><div class="advantage-icon"><i class="fas fa-utensils"></i></div><h3>Кафе</h3><p>Обеды и коктейли</p></div>
+</div>
+
+<section class="slides-section" id="slides">
+    <h2 class="section-title reveal">Наши <span>горки</span></h2>
+    <div class="slides-grid">
+        <div class="slide-card reveal">
+            <div class="slide-img-container">
+                <span class="slide-tag">Хит</span>
+                <img class="slide-img" src="https://e.radikal.host/2026/04/14/caption7db06c5b82305399.jpg" alt="Детская горка" loading="lazy">
+            </div>
+            <div class="slide-info">
+                <h3><i class="fas fa-child"></i> Детский рай</h3>
+                <p>Безопасные горки, бассейн с подогревом и аниматоры</p>
+                <div class="slide-price">от 300 ₽</div>
+            </div>
+        </div>
+        <div class="slide-card reveal">
+            <div class="slide-img-container">
+                <span class="slide-tag">Экстрим</span>
+                <img class="slide-img" src="https://e.radikal.host/2026/04/14/5307880434945874561.jpg" alt="Экстрим горка" loading="lazy">
+            </div>
+            <div class="slide-info">
+                <h3><i class="fas fa-bolt"></i> Экстрим-спуск</h3>
+                <p>Скорость, брызги и адреналин. Высота 18 метров</p>
+                <div class="slide-price">от 600 ₽</div>
+            </div>
+        </div>
+        <div class="slide-card reveal">
+            <div class="slide-img-container">
+                <span class="slide-tag">Всесезонный</span>
+                <img class="slide-img" src="https://e.radikal.host/2026/04/14/XXXL.webp" alt="Крытая горка" loading="lazy">
+            </div>
+            <div class="slide-info">
+                <h3><i class="fas fa-building"></i> Крытый комплекс</h3>
+                <p>Световые эффекты и музыка. Веселье при любой погоде</p>
+                <div class="slide-price">от 450 ₽</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+    <h2 class="section-title reveal">Наша <span>галерея</span></h2>
+    <div class="gallery-grid">
+        <div class="gallery-item reveal"><img class="gallery-img" src="https://e.radikal.host/2026/04/14/bb91eca267d5747cd88a76f1cfcec848.jpg" alt="Аквапарк" loading="lazy"></div>
+        <div class="gallery-item reveal"><img class="gallery-img" src="https://e.radikal.host/2026/04/14/aqua20415dfd4a23396b8.jpg" alt="Аквапарк" loading="lazy"></div>
+        <div class="gallery-item reveal"><img class="gallery-img" src="https://e.radikal.host/2026/04/14/L_height.webp" alt="Аквапарк" loading="lazy"></div>
+        <div class="gallery-item reveal"><img class="gallery-img" src="https://e.radikal.host/2026/04/14/e6a0195cd42ebab4786e3a742e99c0e2.jpg" alt="Аквапарк" loading="lazy"></div>
+    </div>
+</section>
+
+<div class="prices" id="prices">
+    <div class="price-card reveal">
+        <h3><i class="fas fa-child"></i> Детский</h3>
+        <div class="price-amount">600 ₽</div>
+        <ul class="price-list">
+            <li><i class="fas fa-check"></i> Весь день</li>
+            <li><i class="fas fa-check"></i> Детская зона</li>
+            <li><i class="fas fa-check"></i> Сопровождение</li>
+        </ul>
+        <button class="btn" onclick="showPhoneModal('Детский билет', 600)"><i class="fas fa-phone"></i> Выбрать</button>
+    </div>
+    <div class="price-card reveal">
+        <h3><i class="fas fa-user"></i> Взрослый</h3>
+        <div class="price-amount">1200 ₽</div>
+        <ul class="price-list">
+            <li><i class="fas fa-check"></i> Все горки</li>
+            <li><i class="fas fa-check"></i> Лежак</li>
+            <li><i class="fas fa-check"></i> Вода и фрукты</li>
+        </ul>
+        <button class="btn" onclick="showPhoneModal('Взрослый билет', 1200)"><i class="fas fa-phone"></i> Выбрать</button>
+    </div>
+    <div class="price-card reveal featured">
+        <span class="badge">Популярный</span>
+        <h3><i class="fas fa-users"></i> Семейный</h3>
+        <div class="price-amount">3000 ₽</div>
+        <ul class="price-list">
+            <li><i class="fas fa-check"></i> 2 взрослых + 2 детей</li>
+            <li><i class="fas fa-check"></i> Семейная зона</li>
+            <li><i class="fas fa-check"></i> Обед в кафе</li>
+        </ul>
+        <button class="btn" onclick="showPhoneModal('Семейный билет', 3000)"><i class="fas fa-phone"></i> Выбрать</button>
+    </div>
+</div>
+
+<div class="modal" id="phoneModal">
+    <div class="modal-content">
+        <h3><i class="fas fa-phone"></i> Бронирование</h3>
+        <p>Вы выбрали: <strong id="modalTicketName">Детский билет</strong></p>
+        <p>на сумму <strong id="modalTicketPrice">600 ₽</strong></p>
+        <div class="modal-phone">
+            <i class="fas fa-phone-alt"></i> +7 (999) 123-45-67
+        </div>
+        <a href="tel:+79991234567" class="btn-call">
+            <i class="fas fa-phone-alt"></i> Позвонить
+        </a>
+        <button class="btn-close" onclick="closePhoneModal()">Закрыть</button>
+    </div>
+</div>
+
+<section class="reviews-section" id="reviews">
+    <h2 class="section-title reveal">Отзывы <span>гостей</span></h2>
+    <div class="reviews-grid">
+        <div class="review-card reveal">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <div class="review-text">"Отличный аквапарк! Дети в восторге, горки безопасные, вода тёплая. Обязательно приедем ещё!"</div>
+            <div class="review-author"><i class="fas fa-user-circle"></i><div><h4>Анна Смирнова</h4><p>мама двоих детей</p></div></div>
+        </div>
+        <div class="review-card reveal">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <div class="review-text">"Лучший семейный отдых! Чисто, уютно, персонал вежливый. Экстрим-горка — огонь!"</div>
+            <div class="review-author"><i class="fas fa-user-circle"></i><div><h4>Дмитрий Волков</h4><p>постоянный гость</p></div></div>
+        </div>
+        <div class="review-card reveal">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <div class="review-text">"Прекрасное место для выходного дня. Крытый комплекс спасает в любую погоду. Рекомендую!"</div>
+            <div class="review-author"><i class="fas fa-user-circle"></i><div><h4>Елена Морозова</h4><p>туристка</p></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="contacts" id="contacts">
+    <div class="contacts-grid">
+        <div class="contact-item reveal">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h4>Адрес</h4>
+            <p>Москва, ул. Водная, 15</p>
+        </div>
+        <div class="contact-item reveal">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <h4>Телефон</h4>
+            <p>+7 (999) 123-45-67</p>
+        </div>
+        <div class="contact-item reveal">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <h4>Часы работы</h4>
+            <p>10:00 — 23:00</p>
+        </div>
+        <div class="contact-item reveal">
+            <div class="contact-icon"><i class="fas fa-globe"></i></div>
+            <h4>Соцсети</h4>
+            <p>@aquapark_wave</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; 2026 Аквапарк «Волна». Все права защищены.</p>
+</footer>
+
+<script>
+    // Toggle mobile menu
+    function toggleMenu() {
+        document.getElementById('navMenu').classList.toggle('active');
+    }
+
+    // Show modal
+    function showPhoneModal(ticketName, ticketPrice) {
+        document.getElementById('modalTicketName').textContent = ticketName;
+        document.getElementById('modalTicketPrice').textContent = ticketPrice + ' ₽';
+        document.getElementById('phoneModal').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    // Close modal
+    function closePhoneModal() {
+        document.getElementById('phoneModal').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Close modal on click outside
+    document.getElementById('phoneModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closePhoneModal();
+        }
+    });
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closePhoneModal();
+        }
+    });
+
+    // Scroll reveal animation
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px"
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+    });
+</script>
+
+</body>
+</html>
